@@ -146,15 +146,15 @@ var data = {
         ["Dismiss", "11:31 am", " 3:30 pm", "4:00", "0:00"]],
     "btn-custom1" : [
         ["Period","Start","End","Duration","Passing"],        
-        ["1st", " 7:40 am", " 8:28 am", "0:48", "0:08"],
-        ["7th", " 8:36 am", " 9:24 am", "0:48", "0:08"],
-        ["8th", " 9:32 am", "10:20 am", "0:48", "0:08"],
-        ["4th", "10:28 am", "11:16 am", "0:48", "0:08"],
-        ["5th", "11:24 am", "12:12 pm", "0:48", "0:08"],
-        ["6th", "12:20 pm", " 1:08 pm", "0:48", "0:08"],
-        ["2nd", " 1:16 pm", " 2:04 pm", "0:48", "0:08"],
-        ["3rd", " 2:12 pm", " 3:00 pm", "0:48", "0:01"],
-        ["9th", " 3:01 pm", " 3:30 pm", "0:30", " "]],
+        ["1st", " 7:40 am", " 8:12 am", "0:32", "0:08"],
+        ["2nd", " 8:20 am", " 8:52 am", "0:32", "0:08"],
+        ["3A", " 9:00 am", " 9:55 am", "0:55", "0:00"],
+        ["3B", " 9:55 am", "10:50 am", "0:55", "0:12"],
+        ["4th", "11:02 am", "11:39 am", "0:37", "0:08"],
+        ["5th", "11:47 am", "12:24 pm", "0:37", "0:08"],
+        ["6th", "12:32 pm", " 1:09 pm", "0:37", "0:08"],
+        ["7th", " 1:17 pm", " 1:49 pm", "0:32", "0:08"],
+        ["8th", " 1:57 pm", " 2:28 pm", "0:30", " "]],
     "btn-bck2sch" : [
         ["Period","Start","End","Duration","Passing"],
         ["1st", " 6:00 pm", " 6:08 pm", "0:08", "0:10"],
@@ -450,6 +450,9 @@ else if (day.toLocaleDateString('en-Us') == "11/30/2026")
 
 else if (day.toLocaleDateString('en-Us') == "12/4/2026")
     document.getElementById("btn-pep").click();
+
+else if (day.toLocaleDateString('en-Us') == "12/9/2026")
+    document.getElementById("btn-custom1").click();
 
 else if (day.toLocaleDateString('en-Us') == "12/11/2026")
     document.getElementById("btn-noon").click();

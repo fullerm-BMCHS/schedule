@@ -252,6 +252,18 @@ var data = {
         ["02/23/2027", "Tuesday", "Womens Overnight Retreat"],
         ["02/24/2027", "Wednesday", "Womens Overnight Retreat<br>Individual PD"],
         ["02/26/2027", "Friday", "Noon Dismissal"],
+        ["03/02/2027", "Tuesday", "Junior Field Trip"],
+        ["03/03/2027", "Wednesday", "Lockout Drill<br>Faculty Meeting"],
+        ["03/05/2027", "Friday", "Spring Pep Rally"],
+        ["03/09/2027", "Tuesday", "ACT Juniors"],
+        ["03/10/2027", "Wednesday", "New Teacher PLC<br>Individual PD"],
+        ["03/12/2027", "Friday", "TGI Due<br>Final Exams Due<br>End of Q3"],
+        ["03/15/2027 - 03/19/2027", "Monday - Friday", "NO SCHOOL (Spring Break)"],
+        ["03/24/2027", "Wednesday", "Noon Dismissal"],
+        ["03/25/2027", "Thursday", "NO SCHOOL"],
+        ["03/26/2027", "Friday", "NO SCHOOL"],
+        ["03/29/2027", "Monday", "NO SCHOOL"],
+        ["03/31/2027", "Wednesday", "All School Mass<br>Faculty Meeting"],
         ["05/03/2027", "Monday", "AP Testing<br>8am - Human Geography / Physics C: Mechanics<br>12pm - Biology / Italian Language and Culture"],
         ["05/04/2027", "Tuesday", "AP Testing<br>8am - Business with Personal Finance / United States Government and Politics<br>12pm - Microeconomics / European History"],
         ["05/05/2027", "Wednesday", "AP Testing<br>8am - Cybersecurity / English Literature and Composition<br>12pm - Physics 1: Algebra-Based / Physics C: Electricity and Magnetism"],
@@ -490,6 +502,24 @@ else if (day.toLocaleDateString('en-Us') == "1/4/2027")
     document.getElementById("btn-bless").click();
 
 else if (day.toLocaleDateString('en-Us') == "1/8/2027")
+    document.getElementById("btn-allMass").click();
+
+else if (day.toLocaleDateString('en-Us') == "2/1/2027")
+    document.getElementById("btn-allMass").click();
+
+else if (day.toLocaleDateString('en-Us') == "2/10/2027")
+    document.getElementById("btn-allMass").click();
+
+else if (day.toLocaleDateString('en-Us') == "2/26/2027")
+    document.getElementById("btn-noon").click();
+
+else if (day.toLocaleDateString('en-Us') == "3/5/2027")
+    document.getElementById("btn-pep").click();
+
+else if (day.toLocaleDateString('en-Us') == "3/24/2027")
+    document.getElementById("btn-noon").click();
+
+else if (day.toLocaleDateString('en-Us') == "3/31/2027")
     document.getElementById("btn-allMass").click();
     
 // Do not change below here. All custom bells should be above this line

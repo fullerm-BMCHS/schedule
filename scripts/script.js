@@ -458,6 +458,18 @@ else if (day.toLocaleDateString('en-Us') == "12/9/2026")
 
 else if (day.toLocaleDateString('en-Us') == "12/11/2026")
     document.getElementById("btn-noon").click();
+
+else if (day.toLocaleDateString('en-Us') == "12/15/2026")
+    document.getElementById("btn-exams").click();
+
+else if (day.toLocaleDateString('en-Us') == "12/16/2026")
+    document.getElementById("btn-exams").click();
+
+else if (day.toLocaleDateString('en-Us') == "12/17/2026")
+    document.getElementById("btn-exams").click();
+
+else if (day.toLocaleDateString('en-Us') == "12/18/2026")
+    document.getElementById("btn-exams").click();
     
 // Do not change below here. All custom bells should be above this line
 // If no custom schedule was choosen, decide if it is a wednesday

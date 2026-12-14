@@ -235,8 +235,23 @@ var data = {
         ["12/21/2026 - 01/01/2027", "Monday - Friday", "NO SCHOOL (Christmas Break)"],
         ["01/04/2027", "Monday", "Semester 2 Begins<br>New Year Blessing"],
         ["01/05/2027", "Tuesday", "Small Club Picture Day"],
-        ["01/06/2027", "Wednesday", "Large Club Picture Day"],
+        ["01/06/2027", "Wednesday", "Large Club Picture Day<br>Faculty Meeting"],
         ["01/08/2027", "Friday", "All School Mass"],
+        ["01/13/2027", "Wednesday", "Lockdown Drill<br>Individual PD"],
+        ["01/18/2027", "Monday", "NO SCHOOL"],
+        ["01/20/2027", "Wednesday", "Common Course PLC"],
+        ["01/27/2027", "Wednesday", "Department PLC"],
+        ["01/30/2027 - 02/05/2027", "Saturday - Saturday", "Winter Mission Trip to the Dominican Republic"],
+        ["02/01/2027", "Monday", "All School Mass"],
+        ["02/03/2027", "Wednesday", "Common Course PLC"],
+        ["02/08/2027", "Monday", "Tornado / Fire Drill"],
+        ["02/10/2027", "Wednesday", "All School Mass<br>Individual PD"],
+        ["02/15/2027", "Monday", "NO SCHOOL<br>Faculty PD Day"],
+        ["02/16/2027", "Tuesday", "Mens Overnight Retreat"],
+        ["02/17/2027", "Wednesday", "Mens Overnight Retreat<br>Common Course PLC"],
+        ["02/23/2027", "Tuesday", "Womens Overnight Retreat"],
+        ["02/24/2027", "Wednesday", "Womens Overnight Retreat<br>Individual PD"],
+        ["02/26/2027", "Friday", "Noon Dismissal"],
         ["05/03/2027", "Monday", "AP Testing<br>8am - Human Geography / Physics C: Mechanics<br>12pm - Biology / Italian Language and Culture"],
         ["05/04/2027", "Tuesday", "AP Testing<br>8am - Business with Personal Finance / United States Government and Politics<br>12pm - Microeconomics / European History"],
         ["05/05/2027", "Wednesday", "AP Testing<br>8am - Cybersecurity / English Literature and Composition<br>12pm - Physics 1: Algebra-Based / Physics C: Electricity and Magnetism"],
@@ -470,6 +485,12 @@ else if (day.toLocaleDateString('en-Us') == "12/17/2026")
 
 else if (day.toLocaleDateString('en-Us') == "12/18/2026")
     document.getElementById("btn-exams").click();
+
+else if (day.toLocaleDateString('en-Us') == "1/4/2027")
+    document.getElementById("btn-bless").click();
+
+else if (day.toLocaleDateString('en-Us') == "1/8/2027")
+    document.getElementById("btn-allMass").click();
     
 // Do not change below here. All custom bells should be above this line
 // If no custom schedule was choosen, decide if it is a wednesday

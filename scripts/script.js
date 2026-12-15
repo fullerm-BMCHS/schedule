@@ -487,16 +487,16 @@ else if (day.toLocaleDateString('en-Us') == "12/11/2026")
     document.getElementById("btn-noon").click();
 
 else if (day.toLocaleDateString('en-Us') == "12/15/2026")
-    document.getElementById("btn-exams").click();
+    document.getElementById("btn-Exams").click();
 
 else if (day.toLocaleDateString('en-Us') == "12/16/2026")
-    document.getElementById("btn-exams").click();
+    document.getElementById("btn-Exams").click();
 
 else if (day.toLocaleDateString('en-Us') == "12/17/2026")
-    document.getElementById("btn-exams").click();
+    document.getElementById("btn-Exams").click();
 
 else if (day.toLocaleDateString('en-Us') == "12/18/2026")
-    document.getElementById("btn-exams").click();
+    document.getElementById("btn-Exams").click();
 
 else if (day.toLocaleDateString('en-Us') == "1/4/2027")
     document.getElementById("btn-bless").click();
